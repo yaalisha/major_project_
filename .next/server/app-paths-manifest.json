@@ -1,0 +1,9 @@
+{
+  "/api/submissions/route": "app/api/submissions/route.js",
+  "/api/ipfs-upload/route": "app/api/ipfs-upload/route.js",
+  "/role-login/transportation/page": "app/role-login/transportation/page.js",
+  "/transportation/dashboard/page": "app/transportation/dashboard/page.js",
+  "/page": "app/page.js",
+  "/distribution/dashboard/page": "app/distribution/dashboard/page.js",
+  "/role-login/distribution/page": "app/role-login/distribution/page.js"
+}
